@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ZeK – Développeur Web Freelance</title>
+    <meta
+      name="description"
+      content="ZeK est un développeur web freelance spécialisé dans la création de sites modernes, rapides et responsive pour les entrepreneurs, freelances et PME."
+    />
+
+    <!-- Styles -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link rel="stylesheet" href="site-vitrine.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="top">
+      <div class="container header__content">
+        <a href="#top" class="logo">Ze<span>K</span></a>
+
+        <button
+          class="burger"
+          aria-label="Ouvrir le menu"
+          aria-expanded="false"
+          aria-controls="nav"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <nav id="nav" class="nav" aria-label="Navigation principale">
+          <ul>
+            <li><a href="#accueil" class="nav__link active">Accueil</a></li>
+            <li><a href="#apropos" class="nav__link">À propos</a></li>
+            <li><a href="#services" class="nav__link">Compétences</a></li>
+            <li><a href="#realisations" class="nav__link">Projets</a></li>
+            <li><a href="#contact" class="nav__link cta">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section
+      data-aos="fade-up"
+      data-aos-easing="linear"
+      data-aos-duration="300"
+      id="accueil"
+      class="section hero"
+    >
+      <div class="container hero__content">
+        <h1>
+          Des sites web <span class="accent">modernes</span> et
+          <span class="accent">efficaces</span> pour votre activité
+        </h1>
+        <p>
+          Je suis <strong>ZeK</strong>, développeur web freelance. Je crée des
+          sites vitrines, landing pages et e-commerces sur mesure pour vous
+          aider à vous démarquer.
+        </p>
+        <div class="hero__actions">
+          <a href="#services" class="btn">Découvrir mes compétences</a>
+          <a href="#contact" class="btn btn--outline">Travaillons ensemble</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- À propos -->
+    <section id="apropos" class="section">
+      <div class="container grid-2">
+        <div>
+          <h2>À propos de ZeK</h2>
+          <p>
+            Passionné par le web, je conçois des sites performants et responsive
+            qui valorisent votre image. Je mets l'accent sur l'expérience
+            utilisateur, la rapidité de chargement et le référencement naturel.
+          </p>
+          <ul class="checks">
+            <li>Sites 100% responsive</li>
+            <li>Optimisation SEO</li>
+            <li>Code propre et maintenable</li>
+          </ul>
+        </div>
+        <div class="about__img-wrapper">
+          <img
+            src="./ChatGPT Image 25 juil. 2025, 12_05_07.png"
+            alt="Développeur web freelance ZeK"
+            loading="lazy"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Compétences / Services -->
+    <section id="services" class="section section--alt">
+      <div class="container">
+        <h2>Mes compétences</h2>
+        <p class="section__subtitle">
+          Je vous accompagne de l’idée au site en ligne.
+        </p>
+
+        <div class="cards">
+          <article data-aos="fade-up" data-aos-duration="500" class="card">
+            <h3>HTML / CSS / JS</h3>
+            <p>
+              Intégration responsive et animations dynamiques avec des
+              technologies modernes.
+            </p>
+          </article>
+          <article data-aos="fade-up" data-aos-duration="1000" class="card">
+            <h3>WordPress</h3>
+            <p>
+              Création de sites administrables pour PME, freelances et créateurs
+              de contenu.
+            </p>
+          </article>
+          <article data-aos="fade-up" data-aos-duration="1500" class="card">
+          <h3>Optimisation & SEO</h3>
+            <p>
+              Amélioration des performances, accessibilité et référencement
+              naturel.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projets -->
+    <section id="realisations" class="section">
+      <div class="container">
+        <h2>Mes projets</h2>
+        <p class="section__subtitle">
+          Quelques réalisations récentes de sites web.
+        </p>
+
+        <div class="portfolio">
+          <figure
+            data-aos="fade-up"
+            data-aos-duration="500"
+            class="portfolio__item"
+          >
+            <img
+              src="désign.png"
+              alt="Site Vitrine pour une entreprise d'architecture d'intérieur"
+              loading="lazy"
+            />
+            <figcaption>Site Vitrine pour une entreprise d'architecture d'intérieur</figcaption>
+            <figcaption><a href="../epure-design.html">voir le site</a></figcaption>
+          </figure>
+          <figure
+            data-aos="fade-up"
+            data-aos-duration="1000"
+            class="portfolio__item"
+          >
+            <img
+              src="Pow.png"
+              loading="lazy"
+            />
+            <figcaption>Landing page pour un club de fitness</figcaption>
+            <figcaption><a href="../PowerFit/PowerFit.html">voir le site</a></figcaption>
+          </figure>
+          <figure
+            data-aos="fade-up"
+            data-aos-duration="1500"
+            class="portfolio__item"
+          >
+            <img
+              src="./localhost_appli%20Gestion_inde.php.png"
+              alt="Portfolio créatif"
+              loading="lazy"
+            />
+            <figcaption>Portfolio pour un photographe freelance</figcaption>
+            
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section__subtitle">Discutons de votre projet web !</p>
+
+        <form id="contact-form" class="form" novalidate>
+          <div class="form__group">
+            <label for="name">Nom</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="Votre nom"
+              required
+            />
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="email">E‑mail</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="vous@exemple.com"
+              required
+            />
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <div class="form__group">
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              placeholder="Décrivez votre besoin"
+              rows="5"
+              required
+            ></textarea>
+            <span class="error" aria-live="polite"></span>
+          </div>
+
+          <button type="submit" class="btn">Envoyer</button>
+          <p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container footer__content">
+        <p>
+          &copy; <span id="year"></span> ZeK – Développeur Web. Tous droits
+          réservés.
+        </p>
+        <ul class="footer__links">
+          <li><a href="#top">Haut de Page</a></li>
+          <li><a href="">Mentions légales</a></li>
+          <li><a href="">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+    </footer>
+
+    <!-- Scripts -->
+     
+
+
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script>
+  (function () {
+    emailjs.init({
+      publicKey: "fJW2mcK0N3UggzRLW",
+    });
+  })();
+</script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script defer src="./site-vitrine.js"></script>
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>
